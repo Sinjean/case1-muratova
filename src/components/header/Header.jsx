@@ -9,7 +9,7 @@ export function Header() {
                 <li>Отзывы</li>
                 <li>Блог</li>
             </nav>
-            <button className='button-contact'>Конаткты</button>
+            <button className='button-contact'>Контакты</button>
         </header>
     )
 }
